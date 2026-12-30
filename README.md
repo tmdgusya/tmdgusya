@@ -5,10 +5,10 @@ Real Name : **정승현(Jeong Seong Hyeon)**
 ## Contact 🔍
 
 Git-Hub : [https://github.com/tmdgusya](https://github.com/tmdgusya)  
-Blog: [https://roach-wiki.com](https://roach-wiki.com)   
+Blog: [https://blog.roach-dev.workers.dev](https://blog.roach-dev.workers.dev)   
 EngBlog: [https://medium.com/@dev0jsh](https://medium.com/@dev0jsh)  
 **Email :** **dev0jsh@gmail.com**  
-twitter: [@DevRoachLog](https://x.com/DevRoachLog)  
+twitter: [@dev_roach](https://x.com/dev_roach)  
 facebook: https://www.facebook.com/profile.php?id=100004833574793  
 
 ## Open-Source
